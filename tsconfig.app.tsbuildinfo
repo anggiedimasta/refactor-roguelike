@@ -1,1 +1,1 @@
-{"root":["./src/main.ts","./src/smoke.test.ts","./src/types/room.ts","./src/app.vue","./vite.config.ts"],"version":"5.9.3"}
+{"root":["./src/main.ts","./src/smoke.test.ts","./src/composables/usegame.ts","./src/composables/usesound.ts","./src/lib/highlight.ts","./src/lib/scoring.test.ts","./src/lib/scoring.ts","./src/lib/shuffle.test.ts","./src/lib/shuffle.ts","./src/types/room.ts","./src/app.vue","./src/components/diffview.vue","./src/components/feedbackpanel.vue","./src/components/roomview.vue","./vite.config.ts"],"version":"5.9.3"}
