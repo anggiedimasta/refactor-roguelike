@@ -1,6 +1,11 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
-  "linter": { "enabled": true, "rules": { "preset": "recommended" } },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended"
+    }
+  },
   "formatter": {
     "enabled": true,
     "indentStyle": "space",
